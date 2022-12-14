@@ -1,2 +1,2 @@
 # solid-credit-card-validator
-https://github.com/coursework-for-solid-2021/solid-credit-card-validator
+Implement a validator that takes in a credit card number from a common credit card vendor (Visa, MasterCard) and validates it to make sure that it is a valid number. Validator should be implemented  in a way that allows extending it easily when adding new card vendors.
