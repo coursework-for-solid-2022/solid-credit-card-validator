@@ -1,40 +1,24 @@
 package solid;
 
-import javax.swing.plaf.synth.SynthUI;
-import java.util.ArrayList;
+import solid.creditcard.CreditCard;
+import solid.creditcard.CreditCardVendor;
+import solid.creditcard.InputCreditCardConverter;
+import solid.creditcard.validator.CreditCardValidator;
+
 import java.util.regex.Pattern;
 
 public class Main {
     public static void main(String[] args) {
-        System.out.println("Hello world!");
-        Main.validate("4929110989557837");
+        CreditCard card = InputCreditCardConverter.fromText(args[0], args[1]);
+        CreditCardValidator validator = new CreditCardValidator();
+        validator.addVendorValidator(CreditCardVendor.Visa, CreditCardValidator.createValidatorForVisa());
+        validator.addVendorValidator(CreditCardVendor.MasterCard, CreditCardValidator.createValidatorForMasterCard());
+        boolean result = validator.validate(card);
+        System.out.println(result);
     }
 
 
-    public static boolean validate(String creditCardNumber){
-        
-        Pattern pattern = Pattern.compile("\\d+");
-        if(!pattern.matcher(creditCardNumber).matches()){
-            return false;
-        }
 
 
-        if (luhnAlgorithm(creditCardNumber)) return false;
 
-        return true;
-    }
-
-    private static boolean luhnAlgorithm(String creditCardNumber) {
-        int sum = 0;
-        for (int i = 0; i < creditCardNumber.length(); i+=1){
-            int index = creditCardNumber.length()-i-1;
-            int digit = Integer.parseInt(creditCardNumber.substring(index,index+1));
-            if(i % 2 != 0) {
-                digit *= 2;
-                digit = digit >= 10 ? digit % 10 + 1 : digit;
-            }
-            sum += digit;
-        }
-        return sum%10 !=0;
-    }
 }
