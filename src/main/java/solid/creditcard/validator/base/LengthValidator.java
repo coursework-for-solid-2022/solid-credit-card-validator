@@ -1,8 +1,8 @@
-package solid.creditcard.validator.validators;
+package solid.creditcard.validator.base;
 
 import solid.creditcard.CreditCard;
 
-public class LengthValidator extends BaseValidator {
+public class LengthValidator implements Validator {
     private final int minLength;
     private final int maxLength;
     public LengthValidator(int length) {
@@ -16,11 +16,7 @@ public class LengthValidator extends BaseValidator {
 
     @Override
     public boolean validate(CreditCard creditCard) {
-        if(checkLength(creditCard)){
-            return super.validateNext(creditCard);
-        }else{
-            return false;
-        }
+        return checkLength(creditCard);
     }
 
     private boolean checkLength(CreditCard creditCard) {

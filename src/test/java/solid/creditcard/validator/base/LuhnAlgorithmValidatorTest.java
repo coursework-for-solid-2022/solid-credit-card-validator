@@ -1,9 +1,7 @@
-package solid.creditcard.validator.validators;
+package solid.creditcard.validator.base;
 
-import org.junit.jupiter.api.Test;
 import org.junit.jupiter.params.ParameterizedTest;
 import org.junit.jupiter.params.provider.ValueSource;
-import solid.Main;
 import solid.creditcard.CreditCard;
 import solid.creditcard.CreditCardVendor;
 

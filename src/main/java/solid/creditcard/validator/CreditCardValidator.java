@@ -2,39 +2,27 @@ package solid.creditcard.validator;
 
 import solid.creditcard.CreditCard;
 import solid.creditcard.CreditCardVendor;
-import solid.creditcard.validator.validators.IsNumberValidator;
-import solid.creditcard.validator.validators.LengthValidator;
-import solid.creditcard.validator.validators.LuhnAlgorithmValidator;
-import solid.creditcard.validator.validators.Validator;
+import solid.creditcard.validator.base.*;
 
 import java.util.Map;
 import java.util.TreeMap;
 
-public class CreditCardValidator {
+public class CreditCardValidator implements Validator {
     Map<CreditCardVendor, Validator> validators = new TreeMap<>();
 
     public void addVendorValidator(CreditCardVendor vendor, Validator validator){
         validators.put(vendor,validator);
     }
 
+    @Override
     public boolean validate(CreditCard creditCard){
         return validators.get(creditCard.getVendor()).validate(creditCard);
     }
 
-    public static  Validator createValidatorForVisa(){
-        Validator isNumberValidator = new IsNumberValidator();
-        Validator lengthValidator = new LengthValidator(16);
-        Validator luhnAlgorithmValidator = new LuhnAlgorithmValidator();
-        isNumberValidator.setNext(lengthValidator);
-        lengthValidator.setNext(luhnAlgorithmValidator);
-        return isNumberValidator;
-    }
-    public static  Validator createValidatorForMasterCard(){
-        Validator isNumberValidator = new IsNumberValidator();
-        Validator lengthValidator = new LengthValidator(16);
-        Validator luhnAlgorithmValidator = new LuhnAlgorithmValidator();
-        isNumberValidator.setNext(lengthValidator);
-        lengthValidator.setNext(luhnAlgorithmValidator);
-        return isNumberValidator;
+    public static CreditCardValidator createDefaultCreditCardValidator(){
+        CreditCardValidator creditCardValidator = new CreditCardValidator();
+        creditCardValidator.addVendorValidator(CreditCardVendor.Visa, CompoundValidator.createValidatorForVisa());
+        creditCardValidator.addVendorValidator(CreditCardVendor.MasterCard,CompoundValidator.createValidatorForMasterCard());
+        return creditCardValidator;
     }
 }

@@ -4,21 +4,21 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="d7eb10b1-1ffd-4127-95fd-70ed17f7ddb1" name="Changes" comment="add validation by Luhn algorithm">
-      <change afterPath="$PROJECT_DIR$/.idea/uiDesigner.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/solid/creditcard/CreditCard.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/solid/creditcard/CreditCardVendor.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/solid/creditcard/InputCreditCardConverter.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/solid/creditcard/validator/CreditCardValidator.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/solid/creditcard/validator/validators/BaseValidator.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/solid/creditcard/validator/validators/IsNumberValidator.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/solid/creditcard/validator/validators/LengthValidator.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/solid/creditcard/validator/validators/LuhnAlgorithmValidator.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/solid/creditcard/validator/validators/Validator.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/test/java/solid/creditcard/validator/validators/LuhnAlgorithmValidatorTest.java" afterDir="false" />
+    <list default="true" id="d7eb10b1-1ffd-4127-95fd-70ed17f7ddb1" name="Changes" comment="Chain of responsibility version">
+      <change afterPath="$PROJECT_DIR$/src/main/java/solid/creditcard/validator/CreditCardValidatorResultPresenter.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/solid/creditcard/validator/base/CompoundValidator.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/solid/creditcard/validator/base/PrefixValidator.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/solid/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/solid/Main.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/solid/creditcard/InputCreditCardConverter.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/solid/creditcard/CreditCardInputConverter.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/solid/creditcard/validator/CreditCardValidator.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/solid/creditcard/validator/CreditCardValidator.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/solid/creditcard/validator/validators/BaseValidator.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/solid/creditcard/validator/validators/IsNumberValidator.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/solid/creditcard/validator/base/IsNumberValidator.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/solid/creditcard/validator/validators/LengthValidator.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/solid/creditcard/validator/base/LengthValidator.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/solid/creditcard/validator/validators/LuhnAlgorithmValidator.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/solid/creditcard/validator/base/LuhnAlgorithmValidator.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/solid/creditcard/validator/validators/Validator.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/solid/creditcard/validator/base/Validator.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/test/java/solid/MainTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/solid/MainTest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/solid/creditcard/validator/validators/LuhnAlgorithmValidatorTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/solid/creditcard/validator/base/LuhnAlgorithmValidatorTest.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -30,8 +30,8 @@
       <list>
         <option value="Enum" />
         <option value="Interface" />
-        <option value="Class" />
         <option value="JUnit5 Test Class" />
+        <option value="Class" />
       </list>
     </option>
   </component>
@@ -64,12 +64,16 @@
     <key name="CreateTestDialog.Recents.Supers">
       <recent name="" />
     </key>
+    <key name="MoveClassesOrPackagesDialog.RECENTS_KEY">
+      <recent name="solid.creditcard.validator.validators" />
+      <recent name="solid.creditcard.validator" />
+    </key>
     <key name="CreateTestDialog.RecentsKey">
       <recent name="solid.creditcard.validator.validators" />
       <recent name="solid" />
     </key>
   </component>
-  <component name="RunManager" selected="Application.Main">
+  <component name="RunManager" selected="JUnit.MainTest">
     <configuration name="Main" type="Application" factoryName="Application" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="solid.Main" />
       <module name="SOLID-project-maven" />
@@ -89,58 +93,11 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="LuhnAlgorithmValidatorTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
-      <module name="SOLID-project-maven" />
-      <extension name="coverage">
-        <pattern>
-          <option name="PATTERN" value="solid.creditcard.validator.validators.*" />
-          <option name="ENABLED" value="true" />
-        </pattern>
-      </extension>
-      <option name="PACKAGE_NAME" value="solid.creditcard.validator.validators" />
-      <option name="MAIN_CLASS_NAME" value="solid.creditcard.validator.validators.LuhnAlgorithmValidatorTest" />
-      <option name="TEST_OBJECT" value="class" />
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
-    <configuration name="LuhnAlgorithmValidatorTest.shouldCheckValidExampleCard" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
-      <module name="SOLID-project-maven" />
-      <extension name="coverage">
-        <pattern>
-          <option name="PATTERN" value="solid.creditcard.validator.validators.*" />
-          <option name="ENABLED" value="true" />
-        </pattern>
-      </extension>
-      <option name="PACKAGE_NAME" value="solid.creditcard.validator.validators" />
-      <option name="MAIN_CLASS_NAME" value="solid.creditcard.validator.validators.LuhnAlgorithmValidatorTest" />
-      <option name="METHOD_NAME" value="shouldCheckValidExampleCard(java.lang.String)" />
-      <option name="TEST_OBJECT" value="method" />
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
-    <configuration name="LuhnAlgorithmValidatorTest.shouldCheckValidVisaCard" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
-      <module name="SOLID-project-maven" />
-      <extension name="coverage">
-        <pattern>
-          <option name="PATTERN" value="solid.creditcard.validator.validators.*" />
-          <option name="ENABLED" value="true" />
-        </pattern>
-      </extension>
-      <option name="PACKAGE_NAME" value="solid.creditcard.validator.validators" />
-      <option name="MAIN_CLASS_NAME" value="solid.creditcard.validator.validators.LuhnAlgorithmValidatorTest" />
-      <option name="METHOD_NAME" value="shouldCheckValidVisaCard(java.lang.String)" />
-      <option name="TEST_OBJECT" value="method" />
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
     <configuration name="MainTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
       <module name="SOLID-project-maven" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="solid.creditcard.validator.*" />
+          <option name="PATTERN" value="solid.creditcard.validator.base.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -151,17 +108,65 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="MainTest.shouldCheckValidInterpaymentCard" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+    <configuration name="MainTest.shouldCheckInvalidMasterCardCard" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
       <module name="SOLID-project-maven" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="solid.creditcard.validator.*" />
+          <option name="PATTERN" value="solid.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
       <option name="PACKAGE_NAME" value="solid" />
       <option name="MAIN_CLASS_NAME" value="solid.MainTest" />
-      <option name="METHOD_NAME" value="shouldCheckValidInterpaymentCard(java.lang.String)" />
+      <option name="METHOD_NAME" value="shouldCheckInvalidMasterCardCard(java.lang.String)" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="MainTest.shouldCheckInvalidVisaCard" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="SOLID-project-maven" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="solid.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="solid" />
+      <option name="MAIN_CLASS_NAME" value="solid.MainTest" />
+      <option name="METHOD_NAME" value="shouldCheckInvalidVisaCard(java.lang.String)" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="MainTest.shouldCheckValidMasterCardCard" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="SOLID-project-maven" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="solid.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="solid" />
+      <option name="MAIN_CLASS_NAME" value="solid.MainTest" />
+      <option name="METHOD_NAME" value="shouldCheckValidMasterCardCard(java.lang.String)" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="MainTest.shouldCheckValidVisaCard" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="SOLID-project-maven" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="solid.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="solid" />
+      <option name="MAIN_CLASS_NAME" value="solid.MainTest" />
+      <option name="METHOD_NAME" value="shouldCheckValidVisaCard(java.lang.String)" />
       <option name="TEST_OBJECT" value="method" />
       <method v="2">
         <option name="Make" enabled="true" />
@@ -169,11 +174,11 @@
     </configuration>
     <recent_temporary>
       <list>
-        <item itemvalue="JUnit.LuhnAlgorithmValidatorTest" />
-        <item itemvalue="JUnit.LuhnAlgorithmValidatorTest.shouldCheckValidExampleCard" />
-        <item itemvalue="JUnit.LuhnAlgorithmValidatorTest.shouldCheckValidVisaCard" />
         <item itemvalue="JUnit.MainTest" />
-        <item itemvalue="JUnit.MainTest.shouldCheckValidInterpaymentCard" />
+        <item itemvalue="JUnit.MainTest.shouldCheckInvalidMasterCardCard" />
+        <item itemvalue="JUnit.MainTest.shouldCheckValidMasterCardCard" />
+        <item itemvalue="JUnit.MainTest.shouldCheckInvalidVisaCard" />
+        <item itemvalue="JUnit.MainTest.shouldCheckValidVisaCard" />
       </list>
     </recent_temporary>
   </component>
@@ -188,7 +193,7 @@
       <workItem from="1672167971315" duration="7612000" />
       <workItem from="1672227735843" duration="3520000" />
       <workItem from="1672234092128" duration="2706000" />
-      <workItem from="1672246721052" duration="1650000" />
+      <workItem from="1672246721052" duration="8036000" />
     </task>
     <task id="LOCAL-00001" summary="add validation by Luhn algorithm">
       <created>1672177573484</created>
@@ -197,7 +202,14 @@
       <option name="project" value="LOCAL" />
       <updated>1672177573484</updated>
     </task>
-    <option name="localTasksCounter" value="2" />
+    <task id="LOCAL-00002" summary="Chain of responsibility version">
+      <created>1672400093745</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1672400093745</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -216,17 +228,7 @@
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="add validation by Luhn algorithm" />
-    <option name="LAST_COMMIT_MESSAGE" value="add validation by Luhn algorithm" />
-  </component>
-  <component name="XDebuggerManager">
-    <breakpoint-manager>
-      <breakpoints>
-        <line-breakpoint enabled="true" type="java-line">
-          <url>file://$PROJECT_DIR$/src/main/java/solid/Main.java</url>
-          <line>17</line>
-          <option name="timeStamp" value="3" />
-        </line-breakpoint>
-      </breakpoints>
-    </breakpoint-manager>
+    <MESSAGE value="Chain of responsibility version" />
+    <option name="LAST_COMMIT_MESSAGE" value="Chain of responsibility version" />
   </component>
 </project>

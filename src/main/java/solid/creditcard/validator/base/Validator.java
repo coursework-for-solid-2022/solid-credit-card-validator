@@ -1,8 +1,7 @@
-package solid.creditcard.validator.validators;
+package solid.creditcard.validator.base;
 
 import solid.creditcard.CreditCard;
 
 public interface Validator {
-    void setNext(Validator validator);
     boolean validate(CreditCard creditCard);
 }

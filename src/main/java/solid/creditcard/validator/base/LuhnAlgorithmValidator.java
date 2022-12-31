@@ -1,17 +1,13 @@
-package solid.creditcard.validator.validators;
+package solid.creditcard.validator.base;
 
 import solid.creditcard.CreditCard;
 
-public class LuhnAlgorithmValidator  extends BaseValidator{
+public class LuhnAlgorithmValidator implements Validator{
 
 
     @Override
     public boolean validate(CreditCard creditCard) {
-        if(checkLuhnAlgorithm(creditCard)){
-            return super.validateNext(creditCard);
-        }else{
-            return false;
-        }
+        return checkLuhnAlgorithm(creditCard);
     }
 
     private boolean checkLuhnAlgorithm(CreditCard creditCard) {

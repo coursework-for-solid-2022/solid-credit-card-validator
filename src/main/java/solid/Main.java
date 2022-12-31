@@ -1,20 +1,16 @@
 package solid;
 
 import solid.creditcard.CreditCard;
-import solid.creditcard.CreditCardVendor;
-import solid.creditcard.InputCreditCardConverter;
+import solid.creditcard.CreditCardInputConverter;
 import solid.creditcard.validator.CreditCardValidator;
-
-import java.util.regex.Pattern;
+import solid.creditcard.validator.CreditCardValidatorResultPresenter;
 
 public class Main {
     public static void main(String[] args) {
-        CreditCard card = InputCreditCardConverter.fromText(args[0], args[1]);
-        CreditCardValidator validator = new CreditCardValidator();
-        validator.addVendorValidator(CreditCardVendor.Visa, CreditCardValidator.createValidatorForVisa());
-        validator.addVendorValidator(CreditCardVendor.MasterCard, CreditCardValidator.createValidatorForMasterCard());
+        CreditCard card = CreditCardInputConverter.fromText(args[0], args[1]);
+        CreditCardValidator validator = CreditCardValidator.createDefaultCreditCardValidator();
         boolean result = validator.validate(card);
-        System.out.println(result);
+        CreditCardValidatorResultPresenter.printBaseText(result);
     }
 
 
