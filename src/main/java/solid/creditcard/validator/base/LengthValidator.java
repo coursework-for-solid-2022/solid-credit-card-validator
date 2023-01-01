@@ -2,7 +2,7 @@ package solid.creditcard.validator.base;
 
 import solid.creditcard.CreditCard;
 
-public class LengthValidator implements Validator {
+public class LengthValidator implements Validatable {
     private final int minLength;
     private final int maxLength;
     public LengthValidator(int length) {

@@ -9,7 +9,7 @@ import static org.junit.jupiter.api.Assertions.*;
 
 class LuhnAlgorithmValidatorTest {
 
-    Validator validator = new LuhnAlgorithmValidator();
+    Validatable validator = new LuhnAlgorithmValidator();
 
     @ParameterizedTest
     @ValueSource(strings = {

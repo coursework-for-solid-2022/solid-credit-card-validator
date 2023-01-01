@@ -2,16 +2,16 @@ package solid.creditcard.validator.base;
 
 import solid.creditcard.CreditCard;
 
-public class CompoundValidator implements Validator {
-    Validator[] validators;
+public class CompoundValidator implements Validatable {
+    Validatable[] validators;
 
-    public CompoundValidator(Validator[] validators){
+    public CompoundValidator(Validatable[] validators){
         this.validators = validators;
     }
 
     @Override
     public boolean validate(CreditCard creditCard) {
-        for (Validator validator: validators) {
+        for (Validatable validator: validators) {
             if(!validator.validate(creditCard)){
                 return false;
             }
@@ -20,7 +20,7 @@ public class CompoundValidator implements Validator {
     }
 
     public static CompoundValidator createValidatorForVisa(){
-        return new CompoundValidator(new Validator[]{
+        return new CompoundValidator(new Validatable[]{
                 new IsNumberValidator(),
                 new PrefixValidator(new String[]{
                         "4539",
@@ -38,7 +38,7 @@ public class CompoundValidator implements Validator {
         });
     }
     public static CompoundValidator createValidatorForMasterCard(){
-        return new CompoundValidator(new Validator[]{
+        return new CompoundValidator(new Validatable[]{
                 new IsNumberValidator(),
                 new PrefixValidator(new String[]{
                         "51",

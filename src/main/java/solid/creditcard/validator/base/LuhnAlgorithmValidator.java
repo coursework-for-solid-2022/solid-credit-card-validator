@@ -2,7 +2,7 @@ package solid.creditcard.validator.base;
 
 import solid.creditcard.CreditCard;
 
-public class LuhnAlgorithmValidator implements Validator{
+public class LuhnAlgorithmValidator implements Validatable {
 
 
     @Override

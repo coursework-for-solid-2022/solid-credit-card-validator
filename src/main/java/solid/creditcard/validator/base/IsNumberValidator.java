@@ -4,7 +4,7 @@ import solid.creditcard.CreditCard;
 
 import java.util.regex.Pattern;
 
-public class IsNumberValidator implements Validator{
+public class IsNumberValidator implements Validatable {
     private final Pattern pattern = Pattern.compile("\\d+");
 
     @Override

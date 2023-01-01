@@ -7,10 +7,10 @@ import solid.creditcard.validator.base.*;
 import java.util.Map;
 import java.util.TreeMap;
 
-public class CreditCardValidator implements Validator {
-    Map<CreditCardVendor, Validator> validators = new TreeMap<>();
+public class CreditCardValidator implements Validatable {
+    Map<CreditCardVendor, Validatable> validators = new TreeMap<>();
 
-    public void addVendorValidator(CreditCardVendor vendor, Validator validator){
+    public void addVendorValidator(CreditCardVendor vendor, Validatable validator){
         validators.put(vendor,validator);
     }
 

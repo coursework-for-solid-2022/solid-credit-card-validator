@@ -2,7 +2,7 @@ package solid.creditcard.validator.base;
 
 import solid.creditcard.CreditCard;
 
-public class PrefixValidator implements Validator{
+public class PrefixValidator implements Validatable {
 
     String[] prefixes;
 
