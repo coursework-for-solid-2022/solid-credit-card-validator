@@ -1,5 +1,4 @@
 #pragma once
-#include "DataBaseProxy.hpp"
 #include <memory>
 
 #include <functional>

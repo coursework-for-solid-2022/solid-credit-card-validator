@@ -35,7 +35,6 @@ void executeTest(Test test, TestName testName)
 	}
 }
 
-#include "solid_credit_card_validator/DataBaseProxy.hpp"
 #include "solid_credit_card_validator/Validator.hpp"
 
 struct NotAllZerosPolicy : CreditCardValidationPolicy

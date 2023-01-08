@@ -30,15 +30,3 @@ struct EverySecondNumberEven : CreditCardValidationPolicy
 	bool validate(CreditCardData data) override;
 	std::string getFailMessage() override;
 };
-
-
-//Add vendors policies appliers
-struct MasterCardPoliciesApllier : PoliciesApplier
-{
-	MasterCardPoliciesApllier();
-};
-
-struct VisaCardPoliciesApplier : PoliciesApplier
-{
-	VisaCardPoliciesApplier();
-};

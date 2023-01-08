@@ -1,77 +1,21 @@
 #include "UseExample.hpp"
-#include <algorithm>
-#include <memory>
-#include <sstream>
+#include <iostream>
 
-bool EachNumbersFromZeroToNine::validate(CreditCardData data) 
+
+//Add vendors policies appliers
+struct MasterCardPoliciesApllier : PoliciesApplier
 {
-	for (auto codeNumber : data.code) 
-	{
-		if (codeNumber < 0 || codeNumber >= 10) 
-		{
-			m_wrongNumbers.push_back(codeNumber);
-		}
-	}
+	MasterCardPoliciesApllier();
+};
 
-	bool isSuccess = m_wrongNumbers.size() == 0;
-	return isSuccess;
-}
-
-std::string EachNumbersFromZeroToNine::getFailMessage() 
+struct VisaCardPoliciesApplier : PoliciesApplier
 {
-	std::stringstream message;
-	message << "Numbers not in [0...9]: ";
+	VisaCardPoliciesApplier();
+};
 
-	for (auto val : m_wrongNumbers) 
-	{
-		message << val << ',';
-	}
-
-	return message.str();
-}
-
-bool AlwaysSixteenNumbers::validate(CreditCardData data)
-{
-	return data.code.size() == 16;
-}
-
-std::string AlwaysSixteenNumbers::getFailMessage() 
-{
-	return "Not sixteen numbers!";
-}
-
-bool NotAllZerosPolicy::validate(CreditCardData data)
-{
-	return !std::all_of(std::begin(data.code), std::end(data.code), [](int value) { return value == 0;});
-}
-
-std::string NotAllZerosPolicy::getFailMessage() 
-{
-	return "All zeros!";
-}
-
-bool EverySecondNumberEven::validate(CreditCardData data)
-{
-	for (int i = 0; i < data.code.size(); i += 2)
-	{
-		const auto isEven{ data.code.at(i) % 2 == 0 };
-		if (!isEven)
-		{
-			return false;
-		}
-	}
-	return true;
-}
-
-std::string EverySecondNumberEven::getFailMessage()
-{
-	return "Not every second number is even";
-}
-
-
+//add whatever vendor needs to be checked
 MasterCardPoliciesApllier::MasterCardPoliciesApllier() 
 {
-	//add whatever vendor needs to be checked
 	addPolicy(std::make_unique<EachNumbersFromZeroToNine>());
 	addPolicy(std::make_unique<AlwaysSixteenNumbers>());
 	addPolicy(std::make_unique<NotAllZerosPolicy>());
@@ -84,6 +28,12 @@ VisaCardPoliciesApplier::VisaCardPoliciesApplier()
 	addPolicy(std::make_unique<EverySecondNumberEven>());
 }
 
+void validateAndPrintIfFailed(Validator& validator, CreditCardData& data) 
+{
+	bool isSuccess = validator.validate(data);
+	if (!isSuccess)
+		validator.printFailMessages();
+}
 
 
 int main()
@@ -94,33 +44,22 @@ int main()
 	//owner shares his policies with validator
 	Validator validator(vendorPoliciesApplier.get());
 
-	//new card
-	auto notSixteenNumbersCreditCard = CreditCardData{ ID{1}, Code{1,2,3,4} };
-	bool isSuccess = validator.validate(notSixteenNumbersCreditCard);
+	auto notSixteenNumbersCreditCard = CreditCardData{ Code{1,2,3,4} };
+	auto allZerosCard = CreditCardData{ Code{0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0} };
+	auto wrongNumbersCard = CreditCardData{ Code{0,20,0,0,-3,0,0,0,17,0,0,0,0,0,0,0} };
+	auto perfectCard = CreditCardData{ Code{1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0} };
 	
-	if (!isSuccess)
-		validator.printFailMessages();
-
-	//new card
-	auto allZerosCard = CreditCardData{ ID{1}, Code{0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0} };
-	isSuccess = validator.validate(allZerosCard);
-
-	if (!isSuccess)
-		validator.printFailMessages();
+	validateAndPrintIfFailed(validator, notSixteenNumbersCreditCard);
+	validateAndPrintIfFailed(validator, allZerosCard);
+	validateAndPrintIfFailed(validator, wrongNumbersCard);
+	validateAndPrintIfFailed(validator, perfectCard);
 
 
-	//new card
-	auto wrongNumbersCard = CreditCardData{ ID{1}, Code{0,20,0,0,-3,0,0,0,17,0,0,0,0,0,0,0} };
-	isSuccess = validator.validate(wrongNumbersCard);
+	auto visaApplier = std::make_unique<VisaCardPoliciesApplier>();
+	Validator visaValidator(visaApplier.get());
+	
 
-	if (!isSuccess)
-		validator.printFailMessages();
-
-	//new card
-	auto perfectCard = CreditCardData{ ID{1}, Code{1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0} };
-	isSuccess = validator.validate(perfectCard);
-
-	if (!isSuccess)
-		validator.printFailMessages();
-
+	std::cout << "\nnow VISA\n";
+	//for visa its wrong for master card ok
+	validateAndPrintIfFailed(visaValidator, perfectCard);
 }
