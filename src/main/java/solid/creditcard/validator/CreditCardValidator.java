@@ -8,10 +8,10 @@ import java.util.Map;
 import java.util.TreeMap;
 
 public class CreditCardValidator implements Validatable {
-    Map<CreditCardVendor, Validatable> validators = new TreeMap<>();
+    Map<CreditCardVendor, Validatable> validators;
 
-    public void addVendorValidator(CreditCardVendor vendor, Validatable validator){
-        validators.put(vendor,validator);
+    public CreditCardValidator(Map<CreditCardVendor, Validatable> validators) {
+        this.validators = validators;
     }
 
     @Override
@@ -19,10 +19,4 @@ public class CreditCardValidator implements Validatable {
         return validators.get(creditCard.getVendor()).validate(creditCard);
     }
 
-    public static CreditCardValidator createDefaultCreditCardValidator(){
-        CreditCardValidator creditCardValidator = new CreditCardValidator();
-        creditCardValidator.addVendorValidator(CreditCardVendor.Visa, CompoundValidator.createValidatorForVisa());
-        creditCardValidator.addVendorValidator(CreditCardVendor.MasterCard,CompoundValidator.createValidatorForMasterCard());
-        return creditCardValidator;
-    }
 }

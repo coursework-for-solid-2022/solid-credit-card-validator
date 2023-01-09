@@ -4,18 +4,11 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="d7eb10b1-1ffd-4127-95fd-70ed17f7ddb1" name="Changes" comment="CompoundValidator version">
+    <list default="true" id="d7eb10b1-1ffd-4127-95fd-70ed17f7ddb1" name="Changes" comment="refactor&#10;&#10;* Validatable interface name&#10;* input converter &#10;* exception handling">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/solid/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/solid/Main.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/solid/creditcard/CreditCardInputConverter.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/solid/creditcard/CreditCardInputConverter.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/solid/creditcard/validator/CreditCardValidator.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/solid/creditcard/validator/CreditCardValidator.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/solid/creditcard/validator/base/CompoundValidator.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/solid/creditcard/validator/base/CompoundValidator.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/solid/creditcard/validator/base/IsNumberValidator.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/solid/creditcard/validator/base/IsNumberValidator.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/solid/creditcard/validator/base/LengthValidator.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/solid/creditcard/validator/base/LengthValidator.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/solid/creditcard/validator/base/LuhnAlgorithmValidator.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/solid/creditcard/validator/base/LuhnAlgorithmValidator.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/solid/creditcard/validator/base/PrefixValidator.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/solid/creditcard/validator/base/PrefixValidator.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/solid/creditcard/validator/base/Validator.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/solid/creditcard/validator/base/Validatable.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/solid/creditcard/validator/base/LuhnAlgorithmValidatorTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/solid/creditcard/validator/base/LuhnAlgorithmValidatorTest.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -75,7 +68,7 @@
       <recent name="solid" />
     </key>
   </component>
-  <component name="RunManager" selected="Application.Main">
+  <component name="RunManager" selected="JUnit.MainTest">
     <configuration name="Main" type="Application" factoryName="Application" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="solid.Main" />
       <module name="SOLID-project-maven" />
@@ -195,7 +188,8 @@
       <workItem from="1672167971315" duration="7612000" />
       <workItem from="1672227735843" duration="3520000" />
       <workItem from="1672234092128" duration="2706000" />
-      <workItem from="1672246721052" duration="10041000" />
+      <workItem from="1672246721052" duration="11539000" />
+      <workItem from="1673292821258" duration="1625000" />
     </task>
     <task id="LOCAL-00001" summary="add validation by Luhn algorithm">
       <created>1672177573484</created>
@@ -218,7 +212,14 @@
       <option name="project" value="LOCAL" />
       <updated>1672520524845</updated>
     </task>
-    <option name="localTasksCounter" value="4" />
+    <task id="LOCAL-00004" summary="refactor&#10;&#10;* Validatable interface name&#10;* input converter &#10;* exception handling">
+      <created>1672591531753</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1672591531753</updated>
+    </task>
+    <option name="localTasksCounter" value="5" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -239,6 +240,7 @@
     <MESSAGE value="add validation by Luhn algorithm" />
     <MESSAGE value="Chain of responsibility version" />
     <MESSAGE value="CompoundValidator version" />
-    <option name="LAST_COMMIT_MESSAGE" value="CompoundValidator version" />
+    <MESSAGE value="refactor&#10;&#10;* Validatable interface name&#10;* input converter &#10;* exception handling" />
+    <option name="LAST_COMMIT_MESSAGE" value="refactor&#10;&#10;* Validatable interface name&#10;* input converter &#10;* exception handling" />
   </component>
 </project>
