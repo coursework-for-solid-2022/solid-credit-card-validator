@@ -4,7 +4,7 @@ import solid.creditcard.CreditCard;
 
 public class PrefixValidator implements Validatable {
 
-    String[] prefixes;
+    private final String[] prefixes;
 
     public PrefixValidator(String[] prefixes){
         this.prefixes = prefixes;

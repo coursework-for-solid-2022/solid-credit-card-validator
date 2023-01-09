@@ -3,7 +3,7 @@ package solid.creditcard.validator.base;
 import solid.creditcard.CreditCard;
 
 public class CompoundValidator implements Validatable {
-    Validatable[] validators;
+    private final Validatable[] validators;
 
     public CompoundValidator(Validatable[] validators){
         this.validators = validators;
