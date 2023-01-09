@@ -4,11 +4,15 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="d7eb10b1-1ffd-4127-95fd-70ed17f7ddb1" name="Changes" comment="refactor&#10;&#10;* Validatable interface name&#10;* input converter &#10;* exception handling">
+    <list default="true" id="d7eb10b1-1ffd-4127-95fd-70ed17f7ddb1" name="Changes" comment="delete static factory methods">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/solid/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/solid/Main.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/solid/creditcard/CreditCardInputConverter.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/solid/creditcard/CreditCardTextInputConverter.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/solid/creditcard/validator/CreditCardValidator.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/solid/creditcard/validator/CreditCardValidator.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/solid/creditcard/validator/CreditCardValidatorResultPresenter.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/solid/creditcard/validator/CreditCardValidatorTerminalResultPresenter.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/solid/creditcard/validator/base/CompoundValidator.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/solid/creditcard/validator/base/CompoundValidator.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/solid/creditcard/validator/base/PrefixValidator.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/solid/creditcard/validator/base/PrefixValidator.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/solid/MainTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/solid/MainTest.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -189,7 +193,7 @@
       <workItem from="1672227735843" duration="3520000" />
       <workItem from="1672234092128" duration="2706000" />
       <workItem from="1672246721052" duration="11539000" />
-      <workItem from="1673292821258" duration="1625000" />
+      <workItem from="1673292821258" duration="3127000" />
     </task>
     <task id="LOCAL-00001" summary="add validation by Luhn algorithm">
       <created>1672177573484</created>
@@ -219,7 +223,14 @@
       <option name="project" value="LOCAL" />
       <updated>1672591531753</updated>
     </task>
-    <option name="localTasksCounter" value="5" />
+    <task id="LOCAL-00005" summary="delete static factory methods">
+      <created>1673295882704</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1673295882704</updated>
+    </task>
+    <option name="localTasksCounter" value="6" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -241,6 +252,7 @@
     <MESSAGE value="Chain of responsibility version" />
     <MESSAGE value="CompoundValidator version" />
     <MESSAGE value="refactor&#10;&#10;* Validatable interface name&#10;* input converter &#10;* exception handling" />
-    <option name="LAST_COMMIT_MESSAGE" value="refactor&#10;&#10;* Validatable interface name&#10;* input converter &#10;* exception handling" />
+    <MESSAGE value="delete static factory methods" />
+    <option name="LAST_COMMIT_MESSAGE" value="delete static factory methods" />
   </component>
 </project>
