@@ -1,7 +1,7 @@
 package solid.creditcard.validator;
 
-public class CreditCardValidatorResultPresenter {
-    public static void printBaseText(boolean result){
+public class CreditCardValidatorTerminalResultPresenter {
+    public static void render(boolean result){
         if(result){
             System.out.println("valid");
         }else{

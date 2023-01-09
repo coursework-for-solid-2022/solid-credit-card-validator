@@ -1,7 +1,7 @@
 package solid.creditcard;
 
-public class CreditCardInputConverter {
-    public static CreditCard fromText(String vendor, String creditCardNumber){
+public class CreditCardTextInputConverter {
+    public static CreditCard convert(String vendor, String creditCardNumber){
         CreditCardVendor vendorEnum = getVendorEnum(vendor);
         return new CreditCard(vendorEnum,creditCardNumber);
     }
