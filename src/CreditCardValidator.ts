@@ -1,4 +1,4 @@
-import { CreditCard } from "./credit-card/credit-card";
+import { CreditCard } from "./credit-card/CreditCard";
 
 export class CreditCardValidator {
   constructor(private creditCard: CreditCard) {}

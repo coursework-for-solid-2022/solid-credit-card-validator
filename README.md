@@ -34,7 +34,7 @@ class MasterCard extends CreditCard {
 
 ### 1.3 Liskov Substitution Principle (LSP)
 
-The validator follows the Liskov Substitution Principle, which means that any subclass should be able to be used in place of its superclass without causing any issues. In this case, it means that the VisaCard and MasterCard classes should be able to be used interchangeably with the CreditCard class without causing any issues.
+The validator follows the Liskov Substitution Principle, which means that any subclass should be able to be used in place of its superclass without causing any issues. In this case, it means that the VisaCard and MasterCard classes should be able to be used interchangeably with the CreditCard class.
 
 I defined CreditCardValidator class that takes in an instance of the CreditCard class and has a validate() method that calls the validate() method on the injected CreditCard instance. This way, we can use the CreditCardValidator class to validate credit card numbers for any vendor by injecting the appropriate CreditCard subclass.
 
@@ -53,7 +53,7 @@ class CreditCardValidator {
 
 The validator follows the Interface Segregation Principle, which means that clients should not be forced to depend on interfaces they do not use. In this case, it means that the CreditCard class should have a minimal set of methods that are necessary for all credit card vendors, and any additional methods should be added to separate interfaces that can be implemented by specific vendors as needed.
 
-For example, you could define a separate RewardsCard interface with a getRewardsPoints() method that is implemented by vendors that offer rewards programs. This way, clients that only need to validate credit card numbers don't have to depend on the RewardsCard interface.
+For example, we could define a separate RewardsCard interface with a getRewardsPoints() method that is implemented by vendors that offer rewards programs. This way, clients that only need to validate credit card numbers don't have to depend on the RewardsCard interface.
 
 ```typescript
 interface RewardsCard {

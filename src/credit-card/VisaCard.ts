@@ -1,4 +1,4 @@
-import { CreditCard } from "./credit-card";
+import { CreditCard } from "./CreditCard";
 import { verifyChecksum } from "../algorithms";
 
 export class VisaCard extends CreditCard {

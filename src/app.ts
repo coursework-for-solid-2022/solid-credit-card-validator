@@ -1,5 +1,5 @@
 import { VisaCard, MasterCard } from "./credit-card";
-import { CreditCardValidator } from "./credit-card-validator";
+import { CreditCardValidator } from "./CreditCardValidator";
 
 let validator: CreditCardValidator;
 

@@ -1,3 +1,3 @@
-export * from "./credit-card";
-export * from "./master-card";
-export * from "./visa-card";
+export * from "./CreditCard";
+export * from "./MasterCard";
+export * from "./VisaCard";
