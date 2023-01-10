@@ -124,3 +124,9 @@ You can run the tests by running the following command:
 ```
 npm run test
 ```
+
+Results of the implemented tests:
+
+
+![image](https://user-images.githubusercontent.com/31045802/211643742-348d758f-9d83-405c-b106-8496bc7de08e.png)
+
