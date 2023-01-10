@@ -2,7 +2,7 @@ package src.main;
 
 import java.util.regex.Pattern;
 
-public class MastercardNumberValidator implements VendorNumberValidator {
+public class MastercardNumberValidator implements Validatable {
 
     private String regex = "^5[0-5]\\d{14}$";
 

@@ -2,7 +2,7 @@ package src.main;
 
 import java.util.regex.Pattern;
 
-public class VisaNumberValidator implements VendorNumberValidator {
+public class VisaNumberValidator implements Validatable {
 
     private String regex = "^4[0-9]{12}(?:[0-9]{3})?$";
 

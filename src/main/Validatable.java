@@ -1,6 +1,6 @@
 package src.main;
 
-public interface VendorNumberValidator {
+public interface Validatable {
 
     boolean validate(String number);
 

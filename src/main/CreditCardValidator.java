@@ -4,7 +4,7 @@ import java.util.Map;
 
 public class CreditCardValidator {
 
-    private static Map<String, VendorNumberValidator> supportedVendors = Map.of(
+    private static Map<String, Validatable> supportedVendors = Map.of(
         "MasterCard", new MastercardNumberValidator(),
         "Visa", new VisaNumberValidator()
     );
@@ -17,8 +17,8 @@ public class CreditCardValidator {
     }
 
     private static boolean validateVendorNumber(String vendor, String number) {
-        VendorNumberValidator vendorNumberValidator = supportedVendors.get(vendor);
-        return vendorNumberValidator.validate(number);
+        Validatable validatable = supportedVendors.get(vendor);
+        return validatable.validate(number);
     }
 
     private static boolean validate(CreditCard creditCard) {
