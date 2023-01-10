@@ -1,0 +1,258 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="d7eb10b1-1ffd-4127-95fd-70ed17f7ddb1" name="Changes" comment="delete static factory methods">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/solid/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/solid/Main.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/solid/creditcard/CreditCardInputConverter.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/solid/creditcard/CreditCardTextInputConverter.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/solid/creditcard/validator/CreditCardValidator.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/solid/creditcard/validator/CreditCardValidator.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/solid/creditcard/validator/CreditCardValidatorResultPresenter.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/solid/creditcard/validator/CreditCardValidatorTerminalResultPresenter.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/solid/creditcard/validator/base/CompoundValidator.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/solid/creditcard/validator/base/CompoundValidator.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/solid/creditcard/validator/base/PrefixValidator.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/solid/creditcard/validator/base/PrefixValidator.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/solid/MainTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/solid/MainTest.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Enum" />
+        <option value="Interface" />
+        <option value="JUnit5 Test Class" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$" value="master" />
+      </map>
+    </option>
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="MarkdownSettingsMigration">
+    <option name="stateVersion" value="1" />
+  </component>
+  <component name="ProjectId" id="2JVf30PPnQjRb5jGCjdaLvhcef3" />
+  <component name="ProjectLevelVcsManager" settingsEditedManually="true" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;WebServerToolWindowFactoryState&quot;: &quot;false&quot;,
+    &quot;com.intellij.testIntegration.createTest.CreateTestDialog.defaultLibrary&quot;: &quot;JUnit5&quot;,
+    &quot;com.intellij.testIntegration.createTest.CreateTestDialog.defaultLibrarySuperClass.JUnit5&quot;: &quot;&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Modules&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.0&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.0&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="CreateTestDialog.Recents.Supers">
+      <recent name="" />
+    </key>
+    <key name="MoveClassesOrPackagesDialog.RECENTS_KEY">
+      <recent name="solid.creditcard.validator.validators" />
+      <recent name="solid.creditcard.validator" />
+    </key>
+    <key name="CreateTestDialog.RecentsKey">
+      <recent name="solid.creditcard.validator.validators" />
+      <recent name="solid" />
+    </key>
+  </component>
+  <component name="RunManager" selected="JUnit.MainTest">
+    <configuration name="Main" type="Application" factoryName="Application" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="solid.Main" />
+      <module name="SOLID-project-maven" />
+      <option name="PROGRAM_PARAMETERS" value="Visas 4539791325567382" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="solid.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <extension name="software.aws.toolkits.jetbrains.core.execution.JavaAwsConnectionExtension">
+        <option name="credential" />
+        <option name="region" />
+        <option name="useCurrentConnection" value="false" />
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="MainTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="SOLID-project-maven" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="solid.creditcard.validator.base.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="solid" />
+      <option name="MAIN_CLASS_NAME" value="solid.MainTest" />
+      <option name="TEST_OBJECT" value="class" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="MainTest.shouldCheckInvalidMasterCardCard" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="SOLID-project-maven" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="solid.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="solid" />
+      <option name="MAIN_CLASS_NAME" value="solid.MainTest" />
+      <option name="METHOD_NAME" value="shouldCheckInvalidMasterCardCard(java.lang.String)" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="MainTest.shouldCheckInvalidVisaCard" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="SOLID-project-maven" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="solid.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="solid" />
+      <option name="MAIN_CLASS_NAME" value="solid.MainTest" />
+      <option name="METHOD_NAME" value="shouldCheckInvalidVisaCard(java.lang.String)" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="MainTest.shouldCheckValidMasterCardCard" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="SOLID-project-maven" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="solid.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="solid" />
+      <option name="MAIN_CLASS_NAME" value="solid.MainTest" />
+      <option name="METHOD_NAME" value="shouldCheckValidMasterCardCard(java.lang.String)" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="MainTest.shouldCheckValidVisaCard" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="SOLID-project-maven" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="solid.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="solid" />
+      <option name="MAIN_CLASS_NAME" value="solid.MainTest" />
+      <option name="METHOD_NAME" value="shouldCheckValidVisaCard(java.lang.String)" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="JUnit.MainTest" />
+        <item itemvalue="JUnit.MainTest.shouldCheckInvalidMasterCardCard" />
+        <item itemvalue="JUnit.MainTest.shouldCheckValidMasterCardCard" />
+        <item itemvalue="JUnit.MainTest.shouldCheckInvalidVisaCard" />
+        <item itemvalue="JUnit.MainTest.shouldCheckValidVisaCard" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="d7eb10b1-1ffd-4127-95fd-70ed17f7ddb1" name="Changes" comment="" />
+      <created>1672167969122</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1672167969122</updated>
+      <workItem from="1672167971315" duration="7612000" />
+      <workItem from="1672227735843" duration="3520000" />
+      <workItem from="1672234092128" duration="2706000" />
+      <workItem from="1672246721052" duration="11539000" />
+      <workItem from="1673292821258" duration="3127000" />
+    </task>
+    <task id="LOCAL-00001" summary="add validation by Luhn algorithm">
+      <created>1672177573484</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1672177573484</updated>
+    </task>
+    <task id="LOCAL-00002" summary="Chain of responsibility version">
+      <created>1672400093745</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1672400093745</updated>
+    </task>
+    <task id="LOCAL-00003" summary="CompoundValidator version">
+      <created>1672520524845</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1672520524845</updated>
+    </task>
+    <task id="LOCAL-00004" summary="refactor&#10;&#10;* Validatable interface name&#10;* input converter &#10;* exception handling">
+      <created>1672591531753</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1672591531753</updated>
+    </task>
+    <task id="LOCAL-00005" summary="delete static factory methods">
+      <created>1673295882704</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1673295882704</updated>
+    </task>
+    <option name="localTasksCounter" value="6" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="add validation by Luhn algorithm" />
+    <MESSAGE value="Chain of responsibility version" />
+    <MESSAGE value="CompoundValidator version" />
+    <MESSAGE value="refactor&#10;&#10;* Validatable interface name&#10;* input converter &#10;* exception handling" />
+    <MESSAGE value="delete static factory methods" />
+    <option name="LAST_COMMIT_MESSAGE" value="delete static factory methods" />
+  </component>
+</project>
