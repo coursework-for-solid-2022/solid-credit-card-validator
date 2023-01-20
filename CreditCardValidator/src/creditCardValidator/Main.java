@@ -1,8 +1,12 @@
 package creditCardValidator;
 public class Main {
     public static void main(String[] args) {
-        CreditCard creditCard = new CreditCard(args[0], args[1]);
-        CreditCardValidator creditCardValidator = new CreditCardValidator(creditCard);
-        System.out.println("Given card is: " + creditCardValidator.validate());
+        try {
+            CreditCard creditCard = CreditCard.create(args[0], args[1]);
+            if (creditCard != null)
+                System.out.println("valid");
+        } catch (Exception e) {
+            System.out.println("invalid");
+        }
     }
 }

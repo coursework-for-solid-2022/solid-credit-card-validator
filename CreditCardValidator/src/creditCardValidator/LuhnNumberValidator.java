@@ -1,13 +1,9 @@
 package creditCardValidator;
 
 public class LuhnNumberValidator {
-    private final String number;
 
-    public LuhnNumberValidator(String number) {
-        this.number = number;
-    }
 
-    public boolean isValid() {
+    public static boolean isNumberValid(String number) {
         int length = number.length();
         int sum = 0;
         boolean isSecond = false;
