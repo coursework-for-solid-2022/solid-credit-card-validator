@@ -8,6 +8,6 @@ public class CreditCardValidator {
 
     public static boolean areCreditCardArgsValid(String vendor, String number) {
         return LuhnNumberValidator.isNumberValid(number)
-                && VendorConstraintsValidator.areVendorConstraintsValid(vendor, number);
+                && VendorConstraintsValidator.areVendorConstraintsFulfilled(vendor, number);
     }
 }

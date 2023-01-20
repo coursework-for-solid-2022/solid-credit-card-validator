@@ -9,7 +9,10 @@ public class CreditCard {
         this.number = number;
     }
 
-    public static CreditCard create(String vendor, String number) {
+    /**
+     * Static factory method which allows to create only credit cards with valid arguments
+     */
+    public static CreditCard create(String vendor, String number) throws IllegalArgumentException {
         Boolean areArgsValid = CreditCardValidator.areCreditCardArgsValid(vendor, number);
         if (!areArgsValid) {
             throw new IllegalArgumentException("Credit card arguments are invalid");

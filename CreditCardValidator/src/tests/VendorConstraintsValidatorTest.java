@@ -19,7 +19,7 @@ class VendorConstraintsValidatorTest {
             "4929622795881193",
     })
     void testValidVisaNumbers(String number) {
-        Boolean isValid = VendorConstraintsValidator.areVendorConstraintsValid("Visa", number);
+        Boolean isValid = VendorConstraintsValidator.areVendorConstraintsFulfilled("Visa", number);
         Assertions.assertEquals(true, isValid);
     }
 
@@ -32,7 +32,7 @@ class VendorConstraintsValidatorTest {
             "5522924895268935"
     })
     void testValidMasterCardNumbers(String number) {
-        Boolean isValid = VendorConstraintsValidator.areVendorConstraintsValid("MasterCard", number);
+        Boolean isValid = VendorConstraintsValidator.areVendorConstraintsFulfilled("MasterCard", number);
         Assertions.assertEquals(true, isValid);
     }
 
@@ -64,7 +64,7 @@ class VendorConstraintsValidatorTest {
             " "
     })
     void testInvalidVendors(String vendor) {
-        Boolean isValid = VendorConstraintsValidator.areVendorConstraintsValid(vendor, "4539164508202351");
+        Boolean isValid = VendorConstraintsValidator.areVendorConstraintsFulfilled(vendor, "4539164508202351");
         Assertions.assertEquals(false, isValid);
     }
 

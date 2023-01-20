@@ -3,6 +3,11 @@ package creditCardValidator;
 public class LuhnNumberValidator {
 
 
+    /**
+     * Validates given number using Luhn algorithm
+     * @param number
+     * @return {Boolean} result of Luhn algorithm validation
+     */
     public static boolean isNumberValid(String number) {
         int length = number.length();
         int sum = 0;
