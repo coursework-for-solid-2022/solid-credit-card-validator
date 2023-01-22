@@ -1,13 +1,16 @@
 cmake_minimum_required(VERSION 3.11)
 Project(solid_credit_card_validator)
 
-add_executable(main 
-				main.cpp 
-				Interfaces.hpp 
-				CreditCardData.hpp 
-				ValidationStrategies.hpp 
-				ValidationStrategies.cpp
-				CreditCardValidationSystem.hpp 
-				CreditCardValidationSystem.cpp
-				Vendor.hpp 
-				Vendor.cpp)
+set(CMAKE_CXX_STANDARD 20)
+set(CMAKE_CXX_STANDARD_REQUIRED true)
+
+set(src 
+	"InputHandler.hpp"
+	"InputHandler.cpp"
+	"validation.hpp"
+	"Validator.hpp"
+	"Validator.cpp"
+)
+
+add_executable(main main.cpp ${src})
+add_executable(tests tests.cpp ${src})
